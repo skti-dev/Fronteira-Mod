@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "fronteira:block/lunar_seal"
+		},
+		"facing=east": {
+			"model": "fronteira:block/lunar_seal",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "fronteira:block/lunar_seal",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "fronteira:block/lunar_seal",
+			"y": 270
+		}
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"parent": "fronteira:fronteira/act1/first_vestige",
+	"display": {
+		"icon": {
+			"id": "fronteira:star_compass"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act2.star_compass.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act2.star_compass.description"
+		},
+		"frame": "task",
+		"announce_to_chat": false
+	},
+	"criteria": {
+		"reached": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act2/follow_compass"
+			}
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern": [
+		" N ",
+		"FBF"
+	],
+	"key": {
+		"N": "fronteira:tide_core",
+		"F": "fronteira:core_fragment",
+		"B": "minecraft:iron_boots"
+	},
+	"result": {
+		"id": "fronteira:slide_boots"
+	}
+}

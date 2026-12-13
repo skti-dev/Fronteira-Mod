@@ -1,0 +1,6 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "fronteira:block/sealed_stone"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"model": {
+		"type": "minecraft:condition",
+		"property": "minecraft:has_component",
+		"component": "fronteira:blade_charge",
+		"on_true": {
+			"type": "minecraft:model",
+			"model": "fronteira:item/cleft_blade_charged"
+		},
+		"on_false": {
+			"type": "minecraft:model",
+			"model": "fronteira:item/cleft_blade"
+		}
+	}
+}

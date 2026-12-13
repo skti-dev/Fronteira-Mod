@@ -1,0 +1,26 @@
+{
+	"parent": "fronteira:fronteira/root",
+	"display": {
+		"icon": {
+			"id": "fronteira:stone_sentinel_spawn_egg"
+		},
+		"title": {
+			"translate": "advancements.fronteira.vestige.stone_sentinel.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.vestige.stone_sentinel.description"
+		},
+		"frame": "task",
+		"announce_to_chat": false
+	},
+	"criteria": {
+		"killed": {
+			"trigger": "minecraft:player_killed_entity",
+			"conditions": {
+				"entity": {
+					"type": "fronteira:stone_sentinel"
+				}
+			}
+		}
+	}
+}

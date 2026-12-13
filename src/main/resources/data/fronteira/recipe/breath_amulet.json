@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern": [
+		" S ",
+		"C C",
+		" F "
+	],
+	"key": {
+		"S": "minecraft:string",
+		"C": "minecraft:copper_ingot",
+		"F": "fronteira:core_fragment"
+	},
+	"result": {
+		"id": "fronteira:breath_amulet"
+	}
+}

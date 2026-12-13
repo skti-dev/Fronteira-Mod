@@ -1,0 +1,23 @@
+{
+	"parent": "fronteira:fronteira/act2/star_compass",
+	"display": {
+		"icon": {
+			"id": "minecraft:sand"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act2.dunes.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act2.dunes.description"
+		},
+		"frame": "goal"
+	},
+	"criteria": {
+		"reached": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act2/dunes_reached"
+			}
+		}
+	}
+}

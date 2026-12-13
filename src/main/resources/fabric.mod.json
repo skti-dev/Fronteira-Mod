@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "fronteira",
+	"version": "${version}",
+	"name": "Fronteira Partida",
+	"description": "Aventura com Vestígios, segredos e combate de habilidade.",
+	"authors": ["Augusto"],
+	"license": "MIT",
+	"icon": "assets/fronteira/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.fronteira.Fronteira"],
+		"client": ["dev.fronteira.client.FronteiraClient"]
+	},
+	"mixins": [
+		{
+			"config": "fronteira.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

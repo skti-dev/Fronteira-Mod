@@ -1,0 +1,10 @@
+{
+	"variants": {
+		"spent=false": {
+			"model": "fronteira:block/sand_heart"
+		},
+		"spent=true": {
+			"model": "fronteira:block/sand_heart_spent"
+		}
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"parent": "fronteira:fronteira/act1/awaken",
+	"display": {
+		"icon": {
+			"id": "fronteira:astrolabe_core"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act1.first_vestige.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act1.first_vestige.description"
+		},
+		"frame": "goal"
+	},
+	"criteria": {
+		"reached": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act1/astrolabe_defeated"
+			}
+		}
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"parent": "fronteira:fronteira/act1/ruins",
+	"display": {
+		"icon": {
+			"id": "fronteira:core_fragment"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act1.awaken.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act1.awaken.description"
+		},
+		"frame": "task",
+		"announce_to_chat": false
+	},
+	"criteria": {
+		"reached": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act1/awaken_astrolabe"
+			}
+		}
+	}
+}

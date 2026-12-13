@@ -1,0 +1,23 @@
+{
+	"parent": "fronteira:fronteira/act2/dunes",
+	"display": {
+		"icon": {
+			"id": "fronteira:sand_vent"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act2.canyon.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act2.canyon.description"
+		},
+		"frame": "task"
+	},
+	"criteria": {
+		"reached": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act2/explore_canyon"
+			}
+		}
+	}
+}

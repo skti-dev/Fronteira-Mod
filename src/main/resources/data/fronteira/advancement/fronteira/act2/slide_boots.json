@@ -1,0 +1,23 @@
+{
+	"parent": "fronteira:fronteira/act2/sand_tide",
+	"display": {
+		"icon": {
+			"id": "fronteira:slide_boots"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act2.slide_boots.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act2.slide_boots.description"
+		},
+		"frame": "goal"
+	},
+	"criteria": {
+		"worn": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act2/slide_boots"
+			}
+		}
+	}
+}

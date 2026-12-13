@@ -1,0 +1,8 @@
+{
+	"parent": "minecraft:block/cube_bottom_top",
+	"textures": {
+		"side": "fronteira:block/mural_pedestal_side_dawn",
+		"top": "fronteira:block/mural_pedestal_top",
+		"bottom": "fronteira:block/sealed_stone"
+	}
+}

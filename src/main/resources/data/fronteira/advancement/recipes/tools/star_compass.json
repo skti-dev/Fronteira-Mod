@@ -1,0 +1,32 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_astrolabe_core": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "fronteira:astrolabe_core"
+					}
+				]
+			}
+		},
+		"has_the_recipe": {
+			"trigger": "minecraft:recipe_unlocked",
+			"conditions": {
+				"recipe": "fronteira:star_compass"
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_the_recipe",
+			"has_astrolabe_core"
+		]
+	],
+	"rewards": {
+		"recipes": [
+			"fronteira:star_compass"
+		]
+	}
+}

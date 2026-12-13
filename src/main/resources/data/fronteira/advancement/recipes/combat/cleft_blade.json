@@ -1,0 +1,32 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_core_fragment": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "fronteira:core_fragment"
+					}
+				]
+			}
+		},
+		"has_the_recipe": {
+			"trigger": "minecraft:recipe_unlocked",
+			"conditions": {
+				"recipe": "fronteira:cleft_blade"
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_the_recipe",
+			"has_core_fragment"
+		]
+	],
+	"rewards": {
+		"recipes": [
+			"fronteira:cleft_blade"
+		]
+	}
+}

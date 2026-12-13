@@ -1,0 +1,24 @@
+{
+	"parent": "fronteira:fronteira/root",
+	"display": {
+		"icon": {
+			"id": "fronteira:sealed_stone"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act1.ruins.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act1.ruins.description"
+		},
+		"frame": "task",
+		"announce_to_chat": false
+	},
+	"criteria": {
+		"reached": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act1/explore_observatory"
+			}
+		}
+	}
+}

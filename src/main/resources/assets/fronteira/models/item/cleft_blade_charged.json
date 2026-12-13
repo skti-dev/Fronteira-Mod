@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "fronteira:item/cleft_blade_charged"
+	}
+}

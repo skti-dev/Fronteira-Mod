@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "fronteira:block/true_mural"
+		},
+		"facing=east": {
+			"model": "fronteira:block/true_mural",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "fronteira:block/true_mural",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "fronteira:block/true_mural",
+			"y": 270
+		}
+	}
+}

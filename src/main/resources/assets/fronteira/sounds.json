@@ -1,0 +1,564 @@
+{
+	"entity.astrolabe.wake": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.wake",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.activate",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.astrolabe.sleep": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.sleep",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.deactivate",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.astrolabe.phase_direct": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.phase_direct",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.power_select",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.astrolabe.phase_eclipse": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.phase_eclipse",
+		"sounds": [
+			{
+				"name": "minecraft:entity.warden.sonic_charge",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.astrolabe.shield": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.shield",
+		"sounds": [
+			{
+				"name": "minecraft:block.anvil.land",
+				"type": "event",
+				"pitch": 1.6
+			}
+		]
+	},
+	"entity.astrolabe.exposed": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.exposed",
+		"sounds": [
+			{
+				"name": "minecraft:entity.creaking.freeze",
+				"type": "event",
+				"pitch": 0.7
+			}
+		]
+	},
+	"entity.astrolabe.defeated": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.defeated",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.deactivate",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.astrolabe.shatter": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.shatter",
+		"sounds": [
+			{
+				"name": "minecraft:entity.generic.explode",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.astrolabe.hurt": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.hurt",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.hurt",
+				"type": "event"
+			}
+		]
+	},
+	"entity.astrolabe.death": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.death",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.death",
+				"type": "event"
+			}
+		]
+	},
+	"entity.astrolabe.ambient": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.ambient",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.ambient",
+				"type": "event"
+			}
+		]
+	},
+	"entity.astrolabe.orbs_windup": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.orbs_windup",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.power_select",
+				"type": "event",
+				"pitch": 1.8
+			}
+		]
+	},
+	"entity.astrolabe.orbs_fire": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.orbs_fire",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.shoot",
+				"type": "event",
+				"pitch": 0.7
+			}
+		]
+	},
+	"entity.astrolabe.beam_windup": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.beam_windup",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.power_select",
+				"type": "event",
+				"pitch": 1.2
+			}
+		]
+	},
+	"entity.astrolabe.beam_fire": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.beam_fire",
+		"sounds": [
+			{
+				"name": "minecraft:entity.guardian.attack",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.astrolabe.slam_windup": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.slam_windup",
+		"sounds": [
+			{
+				"name": "minecraft:entity.warden.sonic_charge",
+				"type": "event",
+				"pitch": 1.6
+			}
+		]
+	},
+	"entity.astrolabe.slam": {
+		"subtitle": "subtitles.fronteira.entity.astrolabe.slam",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.attack",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.stone_sentinel.windup": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.windup",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.power_select",
+				"type": "event",
+				"pitch": 1.6
+			}
+		]
+	},
+	"entity.stone_sentinel.charge": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.charge",
+		"sounds": [
+			{
+				"name": "minecraft:entity.ravager.attack",
+				"type": "event",
+				"pitch": 1.2
+			}
+		]
+	},
+	"entity.stone_sentinel.hit": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.hit",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.attack",
+				"type": "event",
+				"pitch": 0.9
+			}
+		]
+	},
+	"entity.stone_sentinel.wall": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.wall",
+		"sounds": [
+			{
+				"name": "minecraft:block.anvil.land",
+				"type": "event",
+				"pitch": 0.8
+			}
+		]
+	},
+	"entity.stone_sentinel.stunned": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.stunned",
+		"sounds": [
+			{
+				"name": "minecraft:entity.creaking.freeze",
+				"type": "event",
+				"pitch": 0.8
+			}
+		]
+	},
+	"entity.stone_sentinel.punch": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.punch",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.attack",
+				"type": "event",
+				"pitch": 1.3
+			}
+		]
+	},
+	"entity.stone_sentinel.hurt": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.hurt",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.hurt",
+				"type": "event"
+			}
+		]
+	},
+	"entity.stone_sentinel.death": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.death",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.death",
+				"type": "event"
+			}
+		]
+	},
+	"entity.stone_sentinel.step": {
+		"subtitle": "subtitles.fronteira.entity.stone_sentinel.step",
+		"sounds": [
+			{
+				"name": "minecraft:entity.iron_golem.step",
+				"type": "event",
+				"pitch": 1.3
+			}
+		]
+	},
+	"player.dash": {
+		"subtitle": "subtitles.fronteira.player.dash",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.jump",
+				"type": "event",
+				"pitch": 1.3
+			}
+		]
+	},
+	"player.parry": {
+		"subtitle": "subtitles.fronteira.player.parry",
+		"sounds": [
+			{
+				"name": "minecraft:entity.player.attack.sweep",
+				"type": "event",
+				"pitch": 1.6
+			}
+		]
+	},
+	"player.parry_success": {
+		"subtitle": "subtitles.fronteira.player.parry_success",
+		"sounds": [
+			{
+				"name": "minecraft:item.shield.block",
+				"type": "event",
+				"pitch": 1.4
+			}
+		]
+	},
+	"item.cleft_blade.charged": {
+		"subtitle": "subtitles.fronteira.item.cleft_blade.charged",
+		"sounds": [
+			{
+				"name": "minecraft:block.amethyst_block.chime",
+				"type": "event",
+				"pitch": 1.6
+			}
+		]
+	},
+	"item.cleft_blade.release": {
+		"subtitle": "subtitles.fronteira.item.cleft_blade.release",
+		"sounds": [
+			{
+				"name": "minecraft:item.trident.hit",
+				"type": "event",
+				"pitch": 1.2
+			}
+		]
+	},
+	"item.star_compass.calibrate": {
+		"subtitle": "subtitles.fronteira.item.star_compass.calibrate",
+		"sounds": [
+			{
+				"name": "minecraft:item.lodestone_compass.lock",
+				"type": "event"
+			}
+		]
+	},
+	"block.mural_pedestal.place": {
+		"subtitle": "subtitles.fronteira.block.mural_pedestal.place",
+		"sounds": [
+			{
+				"name": "minecraft:block.end_portal_frame.fill",
+				"type": "event"
+			}
+		]
+	},
+	"block.lunar_seal.open": {
+		"subtitle": "subtitles.fronteira.block.lunar_seal.open",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.activate",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"block.lunar_seal.grind": {
+		"subtitle": "subtitles.fronteira.block.lunar_seal.grind",
+		"sounds": [
+			{
+				"name": "minecraft:block.piston.contract",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"block.true_mural.read": {
+		"subtitle": "subtitles.fronteira.block.true_mural.read",
+		"sounds": [
+			{
+				"name": "minecraft:block.amethyst_block.chime",
+				"type": "event",
+				"pitch": 0.8
+			}
+		]
+	},
+	"music.astrolabe": {
+		"sounds": [
+			{
+				"name": "minecraft:music/game/end/boss",
+				"stream": true,
+				"pitch": 0.85
+			}
+		]
+	},
+	"block.sand_vent.charge": {
+		"subtitle": "subtitles.fronteira.block.sand_vent.charge",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.inhale",
+				"type": "event",
+				"pitch": 0.7
+			}
+		]
+	},
+	"block.sand_vent.blast": {
+		"subtitle": "subtitles.fronteira.block.sand_vent.blast",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.wind_burst",
+				"type": "event",
+				"pitch": 0.8
+			}
+		]
+	},
+	"entity.sand_tide.emerge": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.emerge",
+		"sounds": [
+			{
+				"name": "minecraft:block.sand.break",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.sand_tide.sink": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.sink",
+		"sounds": [
+			{
+				"name": "minecraft:block.sand.place",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.sand_tide.ambient": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.ambient",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.idle_ground",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.sand_tide.hurt": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.hurt",
+		"sounds": [
+			{
+				"name": "minecraft:block.copper.hit",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.sand_tide.death": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.death",
+		"sounds": [
+			{
+				"name": "minecraft:block.copper.break",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.sand_tide.defeated": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.defeated",
+		"sounds": [
+			{
+				"name": "minecraft:ui.toast.challenge_complete",
+				"type": "event",
+				"pitch": 0.8
+			}
+		]
+	},
+	"entity.sand_tide.shield": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.shield",
+		"sounds": [
+			{
+				"name": "minecraft:block.sand.hit",
+				"type": "event",
+				"pitch": 0.7
+			}
+		]
+	},
+	"entity.sand_tide.burrow": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.burrow",
+		"sounds": [
+			{
+				"name": "minecraft:entity.ravager.roar",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.sand_tide.storm": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.storm",
+		"sounds": [
+			{
+				"name": "minecraft:item.elytra.flying",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.sand_tide.fan_windup": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.fan_windup",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.inhale",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.sand_tide.fan_blast": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.fan_blast",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.wind_burst",
+				"type": "event",
+				"pitch": 0.7
+			}
+		]
+	},
+	"entity.sand_tide.wave_windup": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.wave_windup",
+		"sounds": [
+			{
+				"name": "minecraft:block.beacon.ambient",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.sand_tide.wave": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.wave",
+		"sounds": [
+			{
+				"name": "minecraft:entity.generic.splash",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.sand_tide.dive": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.dive",
+		"sounds": [
+			{
+				"name": "minecraft:block.sand.fall",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.sand_tide.burst": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.burst",
+		"sounds": [
+			{
+				"name": "minecraft:entity.generic.explode",
+				"type": "event",
+				"pitch": 0.8
+			}
+		]
+	},
+	"entity.sand_tide.exposed": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.exposed",
+		"sounds": [
+			{
+				"name": "minecraft:block.anvil.land",
+				"type": "event",
+				"pitch": 0.6
+			}
+		]
+	},
+	"entity.sand_tide.tired": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.tired",
+		"sounds": [
+			{
+				"name": "minecraft:entity.breeze.deflect",
+				"type": "event",
+				"pitch": 0.5
+			}
+		]
+	},
+	"entity.sand_tide.perfect_dodge": {
+		"subtitle": "subtitles.fronteira.entity.sand_tide.perfect_dodge",
+		"sounds": [
+			{
+				"name": "minecraft:block.amethyst_block.chime",
+				"type": "event",
+				"pitch": 1.4
+			}
+		]
+	}
+}

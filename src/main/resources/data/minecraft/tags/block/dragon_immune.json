@@ -1,0 +1,9 @@
+{
+	"replace": false,
+	"values": [
+		"fronteira:sealed_stone",
+		"fronteira:lunar_seal",
+		"fronteira:mural_pedestal",
+		"fronteira:true_mural"
+	]
+}

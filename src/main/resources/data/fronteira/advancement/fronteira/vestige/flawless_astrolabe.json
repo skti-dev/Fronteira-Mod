@@ -1,0 +1,27 @@
+{
+	"parent": "fronteira:fronteira/vestige/stone_sentinel",
+	"display": {
+		"icon": {
+			"id": "fronteira:orbital_lens"
+		},
+		"title": {
+			"translate": "advancements.fronteira.vestige.flawless_astrolabe.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.vestige.flawless_astrolabe.description"
+		},
+		"frame": "challenge"
+	},
+	"criteria": {
+		"lens": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "fronteira:orbital_lens"
+					}
+				]
+			}
+		}
+	}
+}

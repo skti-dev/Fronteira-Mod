@@ -1,0 +1,23 @@
+{
+	"parent": "fronteira:fronteira/act2/canyon_depths",
+	"display": {
+		"icon": {
+			"id": "fronteira:tide_core"
+		},
+		"title": {
+			"translate": "advancements.fronteira.act2.sand_tide.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.act2.sand_tide.description"
+		},
+		"frame": "challenge"
+	},
+	"criteria": {
+		"defeated": {
+			"trigger": "fronteira:journal_progress",
+			"conditions": {
+				"objective": "fronteira:act2/tide_defeated"
+			}
+		}
+	}
+}

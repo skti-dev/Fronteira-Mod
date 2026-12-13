@@ -1,0 +1,22 @@
+{
+	"variants": {
+		"filled=false,sun=dawn": {
+			"model": "fronteira:block/mural_pedestal_dawn"
+		},
+		"filled=true,sun=dawn": {
+			"model": "fronteira:block/mural_pedestal_dawn_filled"
+		},
+		"filled=false,sun=zenith": {
+			"model": "fronteira:block/mural_pedestal_zenith"
+		},
+		"filled=true,sun=zenith": {
+			"model": "fronteira:block/mural_pedestal_zenith_filled"
+		},
+		"filled=false,sun=dusk": {
+			"model": "fronteira:block/mural_pedestal_dusk"
+		},
+		"filled=true,sun=dusk": {
+			"model": "fronteira:block/mural_pedestal_dusk_filled"
+		}
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_tide_core": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "fronteira:tide_core"
+					}
+				]
+			}
+		},
+		"has_the_recipe": {
+			"trigger": "minecraft:recipe_unlocked",
+			"conditions": {
+				"recipe": "fronteira:slide_boots"
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_the_recipe",
+			"has_tide_core"
+		]
+	],
+	"rewards": {
+		"recipes": [
+			"fronteira:slide_boots"
+		]
+	}
+}

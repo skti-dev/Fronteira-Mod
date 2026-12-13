@@ -1,0 +1,38 @@
+{
+	"display": {
+		"icon": {
+			"id": "fronteira:hunter_journal"
+		},
+		"title": {
+			"translate": "advancements.fronteira.root.title"
+		},
+		"description": {
+			"translate": "advancements.fronteira.root.description"
+		},
+		"frame": "task",
+		"announce_to_chat": false,
+		"background": "fronteira:block/sealed_stone",
+		"show_toast": false
+	},
+	"criteria": {
+		"journal": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "fronteira:hunter_journal"
+					}
+				]
+			}
+		},
+		"progress": {
+			"trigger": "fronteira:journal_progress"
+		}
+	},
+	"requirements": [
+		[
+			"journal",
+			"progress"
+		]
+	]
+}
